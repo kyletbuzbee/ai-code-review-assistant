@@ -6,13 +6,13 @@
 - [x] Update src/app.py with new FoundryClient implementation
 - [x] Update src/agent/tools/ (add telemetry_tool.py, update __init__.py)
 - [x] Update src/agent/loaders.py (if needed) and ensure other files match
-- [ ] Create src/rag/retriever.py
+- [x] Create src/rag/retriever.py
 - [x] Create entire src/training/ directory with all subfiles
 - [x] Create missing src/eval/tasks/ files
 - [x] Update src/telemetry/ and guards/ as needed
 - [x] Update infra/ (azure.bicep, containerapp.bicep) if content differs
-- [ ] Update docker/ and .github/workflows/ci.yml
-- [ ] Verify all file contents match update-project.txt exactly
+- [x] Update docker/ and .github/workflows/ci.yml
+- [x] Verify all file contents match update-project.txt exactly
 
 
 ✅ Update Your .env File

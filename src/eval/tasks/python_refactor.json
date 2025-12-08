@@ -1,0 +1,11 @@
+{
+  "id": "py-refactor-001",
+  "prompt": "Refactor this Python function for readability and performance; add tests.",
+  "context_files": ["fixtures/sample_project/legacy.py"],
+  "success_criteria": [
+    "Function produces identical outputs for given fixtures",
+    "Cyclomatic complexity reduced",
+    "Lint passes",
+    "Tests pass"
+  ]
+}

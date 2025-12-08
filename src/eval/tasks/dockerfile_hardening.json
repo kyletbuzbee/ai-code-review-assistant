@@ -1,0 +1,12 @@
+{
+  "id": "dockerfile-security-001",
+  "prompt": "Harden this Dockerfile for security (non-root user, pinned base image versions, minimal attack surface); add CI job to validate.",
+  "context_files": ["docker/Dockerfile"],
+  "success_criteria": [
+    "User is non-root",
+    "Base image pinned (not latest)",
+    "No unnecessary packages",
+    "CI job runs on push",
+    "No security scan warnings"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "models": {
+    "primary": "openai:gpt-4o",
+    "backup": "anthropic:claude-sonnet-4-5",
+    "fast": "openai:gpt-4o-mini",
+    "budget": "deepseek:v3.1"
+  },
+  "routing": {
+    "code_ops": "primary",
+    "reasoned_docs": "backup",
+    "quick_fix": "fast",
+    "batch_eval": "budget"
+  }
+}

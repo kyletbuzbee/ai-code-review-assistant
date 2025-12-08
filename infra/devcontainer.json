@@ -1,0 +1,19 @@
+{
+  "name": "Coding Agent Development",
+  "build": {
+    "dockerfile": "../docker/Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-azuretools.vscode-bicep",
+        "ms-vscode.vscode-json"
+      ]
+    }
+  },
+  "forwardPorts": [8000],
+  "mounts": [
+    "source=${localWorkspaceFolder},target=/workspace,type=bind"
+  ]
+}

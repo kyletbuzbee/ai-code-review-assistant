@@ -1,0 +1,4 @@
+- Disallow network calls during code execution.
+- Reject requests for credential harvesting or OS-level modification.
+- Require tests and lint to pass before write_file persists changes.
+- For file operations > 200KB, ask for explicit confirmation.

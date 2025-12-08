@@ -1,0 +1,49 @@
+<!-- Edit this markdown file to update your focus chain list -->
+<!-- Use the format: - [ ] for incomplete items and - [x] for completed items -->
+
+- [x] Update root files (.env.example, pyproject.toml, README.md)
+- [x] Create/add src/ files (config.py, foundry_client.py)
+- [x] Update src/app.py with new FoundryClient implementation
+- [x] Update src/agent/tools/ (add telemetry_tool.py, update __init__.py)
+- [x] Update src/agent/loaders.py (if needed) and ensure other files match
+- [ ] Create src/rag/retriever.py
+- [x] Create entire src/training/ directory with all subfiles
+- [x] Create missing src/eval/tasks/ files
+- [x] Update src/telemetry/ and guards/ as needed
+- [x] Update infra/ (azure.bicep, containerapp.bicep) if content differs
+- [ ] Update docker/ and .github/workflows/ci.yml
+- [ ] Verify all file contents match update-project.txt exactly
+
+
+✅ Update Your .env File
+FOUNDRY_ENDPOINT=https://your-resource.services.ai.azure.com/api/projects/your-project
+FOUNDRY_API_KEY=your-foundry-api-key-here
+FOUNDRY_MODEL_NAME=openai:gpt-4o
+FOUNDRY_PROJECT_ID=your-project-id
+
+# Region and branding context
+REGION=eastus2
+ORG_NAME=Properties 4 Creations
+PRIMARY_CITIES=Tyler, Longview, Jefferson, Marshall
+
+# Optional: telemetry
+OTEL_EXPORTER_OTLP_ENDPOINT=https://otel-collector:4318
+OTEL_SERVICE_NAME=buzz-lightning-fast-coder
+
+🛠 Update foundry_client.py
+Use these environment variables:
+
+python
+class FoundryClient:
+    def __init__(self):
+        self.endpoint = os.getenv("FOUNDRY_ENDPOINT")
+        self.api_key = os.getenv("FOUNDRY_API_KEY")
+        self.project_id = os.getenv("FOUNDRY_PROJECT_ID")
+        self.model = os.getenv("FOUNDRY_MODEL_NAME")
+
+🧠 Update Agent Charter (charter.md)
+Agent Name: buzz-lightning-fast-coder
+Engine: OpenAI gpt-4o
+Region: East US 2 (eastus2)
+Mission: Modular, auditable coding partner for refactor, test, and documentation tasks.
+Brand Context: Properties 4 Creations — East Texas housing mission.

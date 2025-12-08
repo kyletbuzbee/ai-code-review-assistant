@@ -1,0 +1,11 @@
+{
+  "id": "ts-bugfix-001",
+  "prompt": "Fix the TypeScript bug causing null pointer exception and add type safety.",
+  "context_files": ["fixtures/sample_project/buggy.ts"],
+  "success_criteria": [
+    "No runtime errors",
+    "TypeScript compiles without errors",
+    "Tests pass",
+    "Strict mode enabled"
+  ]
+}

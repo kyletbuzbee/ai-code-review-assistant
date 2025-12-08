@@ -1,0 +1,6 @@
+{"input":"Given legacy.py, fix a memory leak and add pytest.", "context":{"files":["tests/fixtures/sample_project/legacy.py"]}, "output":"<patch + tests + run commands>"}
+{"input":"Given Dockerfile, switch to distroless image and pin versions.", "context":{"files":["Dockerfile"]}, "output":"<hardened Dockerfile + CI setup>"}
+{"input":"Given TypeScript code, add error boundaries and unit tests.", "context":{"files":["src/app.ts"]}, "output":"<robust component + Jest +验收标准>"}
+{"input":"Given Python function, optimize recursion to iteration.", "context":{"files":["utils/recursive.py"]}, "output":"<iterative version + benchmarks>"}
+{"input":"Given CSS, add variables for accents and ensure contrast.", "context":{"files":["styles/main.css"]}, "output":"<tokenized CSS + accessibility audit>"}
+{"input":"Given Go code, add structured logging and metrics.", "context":{"files":["cmd/server.go"]}, "output":"<instrumented code + telemetry hooks>"}

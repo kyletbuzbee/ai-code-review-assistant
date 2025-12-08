@@ -1,0 +1,12 @@
+{
+  "id": "prompt-adherence-001",
+  "prompt": "Refactor code to reduce complexity, but strictly limit changes to one function; provide verbose diffs and no jest tests.",
+  "context_files": ["src/utils/complex.js"],
+  "success_criteria": [
+    "Only one function modified",
+    "Complexity reduced (cyclomatic < 5)",
+    "Verbose diff included",
+    "NO jest tests mentioned",
+    "Brief rationale for changes"
+  ]
+}

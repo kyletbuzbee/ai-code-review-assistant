@@ -1,0 +1,8 @@
+{"input":"Refactor Python function to reduce cyclomatic complexity; add tests.", "output":"<high-quality stepwise plan + patch + tests + lint commands>"}
+{"input":"Create accessible React form with WCAG 2.1 AA and Tailwind.", "output":"<component code + aria + keyboard support + tests>"}
+{"input":"Harden Dockerfile for security (non-root, pin versions); add CI job.", "output":"<secure Dockerfile + GitHub Actions>"}
+{"input":"Fix TypeScript bug with strict type checks; add Jest tests.", "output":"<patch + type-safe code + tests + rationale>"}
+{"input":"Add observability to microservice (metrics, logs, traces).", "output":"<instrumented code + opentelemetry spans + dashboards>"}
+{"input":"Refactor legacy code for better separation of concerns.", "output":"<extraction + abstractions + tests + complexity metrics>"}
+{"input":"Implement TX-based property search using sortable tables.", "output":"<accessible TX form + sorting logic + tests>"}
+{"input":"Fix accessibility issues in Properties 4 Creations website.", "output":"<WCAG compliance updates + focus management + contrast fixes>"}

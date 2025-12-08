@@ -1,0 +1,42 @@
+# Application Configuration
+name: buzz-lightning-fast-coder
+description: Your fast AI coding agent for Python, TypeScript, and Docker tasks
+version: "1.0.0"
+contact: kyle@properties4creations.com
+
+# Model Configuration
+foundation_model:
+  provider: openai
+  model: gpt-4o
+  region: East US 2
+  endpoint: https://fullstackcoder-resource.services.ai.azure.com/api/projects/fullstackcoder
+  project_id: fullstackcoder
+  temperature: 0.1  # Low for code generation accuracy
+
+# Tools Enabled
+tools:
+  - file_io
+  - code_execution
+  - linting
+  - testing
+  - repo_search
+  - telemetry
+
+# Brand Context
+brand:
+  org: Properties 4 Creations
+  region: East Texas
+  cities: Tyler, Longview, Jefferson, Marshall
+  mission: Support housing veterans with accessible, reliable tech solutions
+
+# Deployment
+deployment:
+  primary: azure-container-apps
+  optional: docker-compose
+
+# Usage Rules
+guardrails:
+  max_request_size: 10MB
+  timeout: 300s
+  safe_execution: true
+  region_locked: true

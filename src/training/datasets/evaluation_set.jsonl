@@ -1,0 +1,6 @@
+{"input":"Refactor Dockerfile for security (non-root, pin versions); add CI job.", "output":"<secure Dockerfile + GitHub Actions>"}
+{"input":"Fix memory leak in legacy.py with pytest assertions.", "output":"<patched code + test suite>"}
+{"input":"Add WCAG AA compliance to React form component.", "output":"<accessible JSX + keyboard nav + tests>"}
+{"input":"Optimize Py code recursion to DP, add benchmarking.", "output":"<efficient version + performance metrics>"}
+{"input":"Instrument Docker container with OTLP logging.", "output":"<container with telemetry + debug logs>"}
+{"input":"Refactor TS bug: strict null checks and Jest coverage.", "output":"<type-safe TS + full coverage tests>"}
